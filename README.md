@@ -1,4 +1,3 @@
-# AI-Tech-consultant
 # AI Tech Consultant
 
 Three connected services. Tasks 2 and 3 call Task 1 **only over its HTTP API**.

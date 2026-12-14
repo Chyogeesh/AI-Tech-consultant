@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+dist/
+.env
+*.db
+scope_state.json
+task2-inbox-agent/data/state.json
+.venv/
